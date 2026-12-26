@@ -1,6 +1,6 @@
 <p align="center"><img src="resimler/logo.png" alt="AirRivals" width="320"></p>
 
-<p align="center">Flysis oyuncuları için boss saati takibi ve wiki programı.</p>
+<p align="center">Flysis oyuncuları için boss saati takibi ve bilgi programı.</p>
 
 <p align="center"><a href="https://github.com/ercansezdi/airrivals-update-repo/releases/latest/download/AirRivals.exe"><b>AirRivals'ı indir (Windows, 64 bit)</b></a></p>
 
@@ -11,7 +11,7 @@
 - **Boss takibi:** Bossun son kesilme saatini tutar, ne zaman doğabileceğini hesaplar ve geri sayar. Saatler ortaktır: birinin girdiği kaydı herkes görür.
 - **Bildirim:** Boss doğmadan 5 dakika önce ve doğabileceği anda haber verir.
 - **Küçük pencere:** Seçtiğin bossların süresini oyunun üstünde gösterir.
-- **Wiki:** Bosslar, ekler ve istatistikler program içinde açılır.
+- **Bilgi ekranları:** Bosslar, ekler ve istatistikler program içinde açılır.
 
 ## Kurulum
 
@@ -19,7 +19,7 @@
 2. Dosyayı aç. Program imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyayı bu sayfadan indirdiysen **Ek bilgi > Yine de çalıştır** ile açabilirsin.
 3. Görünen adını yaz, sonra oyunu seç. Şimdilik yalnızca Flysis açık.
 
-İlk açılışta wiki verisi iner, bu biraz sürebilir.
+İlk açılışta oyun bilgileri iner, bu biraz sürebilir.
 
 ![Giriş ekranı: görünen ad sorulur](resimler/giris.png)
 
@@ -75,8 +75,4 @@ Evet, **Ayarlar > Zaman gösterimi** bölümünden seç.
 
 - Boss saati kaydettiğinde görünen adın, saat ve IP adresin sunucuya yazılır. Adını ve saati herkes görür, IP adresini yalnızca yönetici görür.
 - Kimin hangi IP'den kayıt yaptığı kötüye kullanımı önlemek için 30 gün saklanır. Uygunsuz ad kullanan veya yanlış kayıt giren kişinin erişimi kapatılabilir; engellenen IP adresi engel kalkana kadar tutulur.
-- Ayarların ve wiki verisi yalnızca kendi bilgisayarında durur.
-
----
-
-Boss, ek ve istatistik bilgilerinin kaynağı: [Flysis Wiki](https://wiki.flysis.com.tr/) ve [Flysis istatistikleri](https://flysis.com.tr/istatistikler).
+- Ayarların ve inen oyun bilgileri yalnızca kendi bilgisayarında durur.
