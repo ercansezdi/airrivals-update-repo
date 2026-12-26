@@ -2,7 +2,7 @@
 
 <p align="center">Flysis oyuncuları için boss saati takibi ve bilgi programı.</p>
 
-<p align="center"><a href="https://github.com/ercansezdi/airrivals-update-repo/releases/latest/download/AirRivals.exe"><b>AirRivals'ı indir (Windows, 64 bit)</b></a></p>
+<p align="center"><b>İndirmek için:</b> bu sayfadaki <b>Releases</b> bölümünde son sürümü aç, <b>AirRivals.exe</b> dosyasını seç (Windows, 64 bit).</p>
 
 ![Boss takibi ekranı: bosslar, son kesilme saatleri ve kalan süreler](resimler/takip.png)
 
@@ -15,7 +15,7 @@
 
 ## Kurulum
 
-1. Yukarıdaki bağlantıdan `AirRivals.exe` dosyasını indir ve Masaüstü gibi bir klasöre koy. Ayrıca kurulum yoktur.
+1. **Releases** bölümündeki son sürümden `AirRivals.exe` dosyasını indir ve Masaüstü gibi bir klasöre koy. Ayrıca kurulum yoktur.
 2. Dosyayı aç. Program imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyayı bu sayfadan indirdiysen **Ek bilgi > Yine de çalıştır** ile açabilirsin.
 3. Görünen adını yaz, sonra oyunu seç. Şimdilik yalnızca Flysis açık.
 
