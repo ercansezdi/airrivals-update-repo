@@ -11,7 +11,7 @@
 - **Boss takibi:** Bossun son kesilme saatini tutar, ne zaman doğabileceğini hesaplar ve geri sayar. Saatler ortaktır: birinin girdiği kaydı herkes görür.
 - **Bildirim:** Boss doğmadan 5 dakika önce ve doğabileceği anda haber verir.
 - **Küçük pencere:** Seçtiğin bossların süresini oyunun üstünde gösterir.
-- **Bilgi ekranları:** Bosslar, ekler ve istatistikler program içinde açılır.
+- **Bilgi ekranları:** Ekler ve istatistikler program içinde açılır.
 
 ## Kurulum
 
@@ -45,17 +45,15 @@
 
 Tam ekran oyunun üstünde görünmeyebilir. Oyunu pencere modunda çalıştır.
 
-## Bosslar ve ekler
+## Ekler ve istatistikler
 
-**Bosslar** sekmesinde bossun yerini, doğuş süresini, ödüllerini ve özelliklerini bulursun. **Ekler** sekmesinde silah ve zırh eklerini özelliğe göre süzebilirsin.
-
-![Bosslar sekmesi](resimler/bosslar.png)
+**Ekler** sekmesinde silah ve zırh eklerini özelliğe göre süzebilirsin. **İstatistikler** sekmesinde oyunun sayılarını tablo olarak görürsün.
 
 ![Ekler sekmesi](resimler/ekler.png)
 
 ## Güncelleme
 
-Yeni sürüm çıkınca programın üstünde **Güncelle** düğmesi görünür. Basınca program yeni sürümü indirir ve yeniden açılır. Ayarların kalır.
+Program açılınca yeni sürümü kendiliğinden indirir ve kapanınca kurar. Beklemek istemezsen üstte çıkan düğmeyle hemen yeniden başlatabilirsin. Ayarların kalır.
 
 ## Sık sorulanlar
 
